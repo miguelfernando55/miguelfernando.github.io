@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Apresentação de uma câmara de tratamento alimentar com dióxido de carbono (CO₂).">
+  <title>Câmara de Tratamento Alimentar com CO₂</title>
+  <style>
+    :root {
+      --navy: #102b3f;
+      --blue: #176b87;
+      --teal: #24a19c;
+      --light: #f2f7f8;
+      --text: #243746;
+      --muted: #617581;
+      --white: #fff;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+      color: var(--text);
+      background: var(--white);
+    }
+    header {
+      background: var(--navy);
+      color: var(--white);
+      padding: 1rem 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    .brand { font-weight: 700; letter-spacing: .3px; }
+    nav { display: flex; flex-wrap: wrap; gap: 1rem; }
+    nav a { color: var(--white); text-decoration: none; font-size: .95rem; }
+    nav a:hover { text-decoration: underline; }
+    .hero {
+      padding: 5.5rem 5%;
+      color: var(--white);
+      background: linear-gradient(120deg, rgba(16,43,63,.97), rgba(23,107,135,.88));
+    }
+    .hero-inner { max-width: 1100px; margin: auto; }
+    .eyebrow {
+      color: #8ee4dc;
+      text-transform: uppercase;
+      font-size: .8rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+    }
+    h1 { max-width: 780px; font-size: clamp(2.2rem, 5vw, 4rem); line-height: 1.1; margin: .7rem 0 1rem; }
+    .hero p { max-width: 720px; font-size: 1.15rem; color: #e1edf1; }
+    .button {
+      display: inline-block; margin-top: 1rem; padding: .8rem 1.2rem;
+      background: var(--teal); color: #082b35; font-weight: 700;
+      border-radius: 6px; text-decoration: none;
+    }
+    main section { padding: 4rem 5%; }
+    .container { max-width: 1100px; margin: auto; }
+    h2 { color: var(--navy); font-size: clamp(1.7rem, 3vw, 2.4rem); margin-top: 0; }
+    .intro { max-width: 760px; color: var(--muted); }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.2rem; margin-top: 2rem; }
+    .card { padding: 1.5rem; border: 1px solid #dce7ea; border-radius: 12px; background: var(--white); }
+    .card .icon { font-size: 1.8rem; }
+    .card h3 { margin: .6rem 0; color: var(--navy); }
+    .tint { background: var(--light); }
+    .steps { counter-reset: step; display: grid; gap: 1rem; margin-top: 2rem; }
+    .step { display: grid; grid-template-columns: 48px 1fr; gap: 1rem; align-items: start; }
+    .step::before {
+      counter-increment: step; content: counter(step);
+      display: grid; place-items: center; width: 42px; height: 42px;
+      border-radius: 50%; background: var(--blue); color: white; font-weight: 700;
+    }
+    .step h3 { margin: 0 0 .25rem; color: var(--navy); }
+    .notice { border-left: 5px solid #d48b18; background: #fff8e9; padding: 1.2rem 1.4rem; border-radius: 6px; }
+    .notice strong { color: #754a06; }
+    .specs { width: 100%; border-collapse: collapse; margin-top: 1.5rem; background: white; }
+    .specs th, .specs td { text-align: left; padding: .9rem; border-bottom: 1px solid #dce7ea; vertical-align: top; }
+    .specs th { width: 35%; color: var(--navy); }
+    .contact { background: var(--navy); color: var(--white); }
+    .contact h2 { color: var(--white); }
+    .contact p { color: #dce9ee; }
+    footer { background: #091e2c; color: #c3d2d9; text-align: center; padding: 1.2rem 5%; font-size: .9rem; }
+    @media (max-width: 600px) {
+      header { align-items: flex-start; }
+      nav { gap: .7rem; }
+      .hero { padding-top: 4rem; padding-bottom: 4rem; }
+      main section { padding-top: 3rem; padding-bottom: 3rem; }
+      .specs th, .specs td { display: block; width: 100%; }
+      .specs th { padding-bottom: .2rem; border-bottom: 0; }
+      .specs td { padding-top: .2rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">CO₂ FoodTech</div>
+    <nav aria-label="Navegação principal">
+      <a href="#sobre">O equipamento</a>
+      <a href="#processo">Processo</a>
+      <a href="#caracteristicas">Características</a>
+      <a href="#seguranca">Segurança</a>
+      <a href="#contactos">Contactos</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="eyebrow">Tecnologia para a indústria alimentar</div>
+      <h1>Câmara de tratamento alimentar com CO₂</h1>
+      <p>Uma solução de ambiente controlado para processos alimentares específicos, concebida para integrar monitorização, rastreabilidade e medidas de segurança adequadas.</p>
+      <a class="button" href="#sobre">Conhecer a solução</a>
+    </div>
+  </section>
+
+  <main>
+    <section id="sobre">
+      <div class="container">
+        <h2>O equipamento</h2>
+        <p class="intro">Uma câmara de tratamento com dióxido de carbono (CO₂) é um sistema fechado no qual as condições do processo são controladas e monitorizadas. A aplicação adequada depende do alimento, do objetivo do tratamento e da validação técnica e regulamentar do processo.</p>
+        <div class="cards">
+          <article class="card">
+            <div class="icon" aria-hidden="true">⚙️</div>
+            <h3>Ambiente controlado</h3>
+            <p>Concebido para manter e acompanhar as condições definidas para um processo validado.</p>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true">📊</div>
+            <h3>Monitorização</h3>
+            <p>Possibilidade de registar parâmetros, eventos e dados relevantes para a rastreabilidade.</p>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true">🛡️</div>
+            <h3>Segurança integrada</h3>
+            <p>O projeto deve considerar deteção de CO₂, alarmes, ventilação e procedimentos de emergência.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="processo" class="tint">
+      <div class="container">
+        <h2>Visão geral do processo</h2>
+        <p class="intro">As etapas abaixo são ilustrativas. Os parâmetros concretos de operação devem ser definidos por especialistas e validados para o produto e a finalidade em causa.</p>
+        <div class="steps">
+          <div class="step">
+            <div><h3>Preparação do produto</h3><p>Identificação do lote, verificação do estado do alimento e preparação de acordo com o procedimento aprovado.</p></div>
+          </div>
+          <div class="step">
+            <div><h3>Colocação na câmara</h3><p>Carregamento conforme a capacidade e as regras higiénicas e de segurança estabelecidas.</p></div>
+          </div>
+          <div class="step">
+            <div><h3>Tratamento monitorizado</h3><p>Execução de um ciclo previamente validado, com registo dos parâmetros relevantes.</p></div>
+          </div>
+          <div class="step">
+            <div><h3>Verificação e libertação</h3><p>Revisão dos registos e confirmação dos critérios de qualidade e segurança alimentar antes da libertação do lote.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="caracteristicas">
+      <div class="container">
+        <h2>Características técnicas</h2>
+        <p class="intro">Preencha esta tabela com os dados reais do equipamento. Não utilize valores estimados como especificações finais.</p>
+        <table class="specs">
+          <tbody>
+            <tr><th scope="row">Modelo / fabricante</th><td>A definir</td></tr>
+            <tr><th scope="row">Dimensões internas</th><td>A definir (mm)</td></tr>
+            <tr><th scope="row">Capacidade por lote</th><td>A definir (kg ou unidades)</td></tr>
+            <tr><th scope="row">Materiais em contacto com o produto</th><td>A definir, conforme os requisitos alimentares aplicáveis</td></tr>
+            <tr><th scope="row">Instrumentação</th><td>A definir: sensores, registo de dados e sistema de controlo</td></tr>
+            <tr><th scope="row">Sistemas de segurança</th><td>A definir por avaliação de risco e normas aplicáveis</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="seguranca" class="tint">
+      <div class="container">
+        <h2>Segurança e conformidade</h2>
+        <div class="notice">
+          <strong>Atenção: risco de asfixia.</strong>
+          <p>O CO₂ pode acumular-se sem ser detetado pelos sentidos e, em concentrações elevadas, pode causar perda de consciência ou morte. A instalação deve ser avaliada por profissionais competentes e incluir, conforme a avaliação de risco, deteção de gás, alarmes, ventilação adequada, prevenção de acesso durante condições perigosas e procedimentos de emergência.</p>
+        </div>
+        <ul>
+          <li>Validar o processo para cada alimento e objetivo pretendido.</li>
+          <li>Documentar os riscos, a formação dos operadores e os procedimentos de emergência.</li>
+          <li>Verificar os requisitos legais e de segurança alimentar aplicáveis no local de instalação.</li>
+          <li>Não considerar o tratamento como garantia de segurança alimentar sem validação adequada.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contactos" class="contact">
+      <div class="container">
+        <h2>Peça mais informações</h2>
+        <p>Adicione aqui os contactos da empresa, o endereço de correio eletrónico e os dados comerciais.</p>
+        <p><strong>Empresa:</strong> [Nome da empresa]<br>
+           <strong>Email:</strong> [email@empresa.pt]<br>
+           <strong>Telefone:</strong> [Número de contacto]</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="ano"></span> CO₂ FoodTech — Conteúdo informativo. Substitua os campos de exemplo pelos dados verificados do seu equipamento.</p>
+  </footer>
+  <script>
+    document.getElementById("ano").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
